@@ -1,12 +1,15 @@
 {
-  "version": "0.3.0",
-  "versionCode": 9,
+  "version": "0.4.0",
+  "versionCode": 13,
   "apkUrl": "https://github.com/valejo453/finza-releases/raw/main/finza.apk",
-  "sha256": "207fcc0a9e86fdec750690b6e990597720fd7fb4ae557a9fce724afa15624f65",
+  "sha256": "0a35d6eee4b4213c366de4e79f831a7d4e7248865a61f3919fe053ae3a2a0871",
   "notes": [
-    "Asesor de IA: chat, registro con IA, consejo del día y resúmenes",
-    "Monto con el teclado del celular y campos visibles con el teclado",
-    "Eliminar lo que no tiene movimientos y restaurar archivados"
+    "Varios ingresos principales: se suman si caen el mismo día",
+    "Actualizaciones dentro de la app",
+    "Bloqueo con huella o PIN",
+    "Tipo de cambio automático del Banguat",
+    "Avisos de pagos, ingresos y resúmenes",
+    "Fechas con formato automático"
   ],
-  "publishedAt": "2026-12-03T19:02:09Z"
+  "publishedAt": "2026-12-03T21:38:23Z"
 }

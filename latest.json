@@ -1,15 +1,12 @@
 {
-  "version": "0.4.0",
-  "versionCode": 13,
+  "version": "0.4.1",
+  "versionCode": 14,
   "apkUrl": "https://github.com/valejo453/finza-releases/raw/main/finza.apk",
-  "sha256": "0a35d6eee4b4213c366de4e79f831a7d4e7248865a61f3919fe053ae3a2a0871",
+  "sha256": "1b0504ba33a421e8c5854bc21abd42d8ddc80c7b6670c28c74b274e39502d57e",
   "notes": [
-    "Varios ingresos principales: se suman si caen el mismo día",
-    "Actualizaciones dentro de la app",
-    "Bloqueo con huella o PIN",
-    "Tipo de cambio automático del Banguat",
-    "Avisos de pagos, ingresos y resúmenes",
-    "Fechas con formato automático"
+    "Los salarios ya incluidos en tu saldo no se piden; botón «Ya estaba en mi saldo»",
+    "El asesor ya no corta sus respuestas",
+    "Textos más claros en tipo de cambio e ingresos"
   ],
-  "publishedAt": "2026-12-03T21:38:23Z"
+  "publishedAt": "2026-12-03T22:07:15Z"
 }

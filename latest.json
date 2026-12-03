@@ -1,12 +1,11 @@
 {
-  "version": "0.2.0",
-  "versionCode": 6,
+  "version": "0.2.1",
+  "versionCode": 7,
   "apkUrl": "https://github.com/valejo453/finza-releases/raw/main/finza.apk",
-  "sha256": "dfa551ce6714fcece1ae3b77756908503e68a33dd9561b798dc1146ab212f179",
+  "sha256": "ae34f789aa7a1caf8fd7970c3bcb26b55e768093864e777db13a4188f0bc6fe2",
   "notes": [
-    "Etapa 2: tus cuentas, tarjetas, préstamos e ingresos",
-    "Registro rápido de gastos, ingresos y movimientos entre cuentas",
-    "Plan con metas, deudas y presupuestos"
+    "Quincenas con monto distinto y pago a fin de mes",
+    "Extrafinanciamientos con tasa, cuota real y saldo a capital"
   ],
-  "publishedAt": "2026-12-03T12:47:12Z"
+  "publishedAt": "2026-12-03T16:09:25Z"
 }

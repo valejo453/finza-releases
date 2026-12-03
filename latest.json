@@ -1,12 +1,11 @@
 {
-  "version": "0.4.1",
-  "versionCode": 14,
+  "version": "0.5.0",
+  "versionCode": 15,
   "apkUrl": "https://github.com/valejo453/finza-releases/raw/main/finza.apk",
-  "sha256": "1b0504ba33a421e8c5854bc21abd42d8ddc80c7b6670c28c74b274e39502d57e",
+  "sha256": "26b27aba883fd404b884404612243518b1337dd3dd692fb0a25ed34e47eb513c",
   "notes": [
-    "Los salarios ya incluidos en tu saldo no se piden; botón «Ya estaba en mi saldo»",
-    "El asesor ya no corta sus respuestas",
-    "Textos más claros en tipo de cambio e ingresos"
+    "Copia de seguridad diaria cifrada en tu Google Drive",
+    "Restaurar tus datos en un celular nuevo"
   ],
-  "publishedAt": "2026-12-03T22:07:15Z"
+  "publishedAt": "2026-12-03T23:13:01Z"
 }

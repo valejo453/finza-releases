@@ -1,11 +1,12 @@
 {
-  "version": "0.2.1",
-  "versionCode": 7,
+  "version": "0.3.0",
+  "versionCode": 9,
   "apkUrl": "https://github.com/valejo453/finza-releases/raw/main/finza.apk",
-  "sha256": "ae34f789aa7a1caf8fd7970c3bcb26b55e768093864e777db13a4188f0bc6fe2",
+  "sha256": "207fcc0a9e86fdec750690b6e990597720fd7fb4ae557a9fce724afa15624f65",
   "notes": [
-    "Quincenas con monto distinto y pago a fin de mes",
-    "Extrafinanciamientos con tasa, cuota real y saldo a capital"
+    "Asesor de IA: chat, registro con IA, consejo del día y resúmenes",
+    "Monto con el teclado del celular y campos visibles con el teclado",
+    "Eliminar lo que no tiene movimientos y restaurar archivados"
   ],
-  "publishedAt": "2026-12-03T16:09:25Z"
+  "publishedAt": "2026-12-03T19:02:09Z"
 }

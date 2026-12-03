@@ -1,10 +1,10 @@
 {
-  "version": "0.1.0",
-  "versionCode": 4,
+  "version": "0.1.1",
+  "versionCode": 5,
   "apkUrl": "https://github.com/valejo453/finza-releases/raw/main/finza.apk",
-  "sha256": "b2a9b67cc0546ecc0b67fdabcf40468c9f58b788fc379e79329c7b0ae687bc28",
+  "sha256": "556e712c8b502c86ac67cd796d15e23f0f7115fb948af5efe06da26d52aa6db5",
   "notes": [
-    "Primera versión: base de la app, motor financiero y base de datos cifrada"
+    "Arreglo: la base de datos cifrada ya abre correctamente"
   ],
-  "publishedAt": "2026-12-03T07:29:25Z"
+  "publishedAt": "2026-12-03T07:54:28Z"
 }

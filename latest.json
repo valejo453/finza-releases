@@ -1,11 +1,10 @@
 {
-  "version": "0.5.0",
-  "versionCode": 15,
+  "version": "0.5.1",
+  "versionCode": 16,
   "apkUrl": "https://github.com/valejo453/finza-releases/raw/main/finza.apk",
-  "sha256": "26b27aba883fd404b884404612243518b1337dd3dd692fb0a25ed34e47eb513c",
+  "sha256": "e23dce072b6a35a943fff22e8b7c82ad47f805f537ce588228ed7c7d57e63813",
   "notes": [
-    "Copia de seguridad diaria cifrada en tu Google Drive",
-    "Restaurar tus datos en un celular nuevo"
+    "Primeros pasos en Inicio: qué te falta configurar"
   ],
-  "publishedAt": "2026-12-03T23:13:01Z"
+  "publishedAt": "2026-12-03T23:43:51Z"
 }

@@ -1,10 +1,14 @@
 {
-  "version": "0.5.1",
-  "versionCode": 16,
+  "version": "0.6.0",
+  "versionCode": 17,
   "apkUrl": "https://github.com/valejo453/finza-releases/raw/main/finza.apk",
-  "sha256": "e23dce072b6a35a943fff22e8b7c82ad47f805f537ce588228ed7c7d57e63813",
+  "sha256": "aa0ec09895ddc2113aa748b7a3f1501b3d0e75692128f266a60d8927a6029a00",
   "notes": [
-    "Primeros pasos en Inicio: qué te falta configurar"
+    "Arreglo: al volver con bloqueo ya no te saca de Registrar",
+    "Metas: apartar mueve el dinero a tu cuenta de ahorro en un paso",
+    "Avisos: pago 3 días antes, riesgo de quedarte corto y presupuestos",
+    "Modo claro u oscuro en Ajustes",
+    "Revisa duplicados también en lo que confirmas con la IA"
   ],
-  "publishedAt": "2026-12-03T23:43:51Z"
+  "publishedAt": "2026-12-04T00:33:52Z"
 }

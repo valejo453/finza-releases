@@ -1,11 +1,12 @@
 {
-  "version": "0.6.2",
-  "versionCode": 19,
+  "version": "0.6.4",
+  "versionCode": 21,
   "apkUrl": "https://github.com/valejo453/finza-releases/raw/main/finza.apk",
-  "sha256": "0b7b248a5ec9edbd98ffb3132d57f02cf01e74790aea0b4ee62155717e158174",
+  "sha256": "c3a2f1a49951f18dd39f1b3c6a789e7f040a72dae469a3e4c84d720eba91fd32",
   "notes": [
-    "«Ver cómo se calcula» muestra cada pago y tarjeta de lo comprometido",
-    "Consejo del día más confiable"
+    "Asesor con criterio de contador, asesor financiero y administrador",
+    "Simula cuotas y plazos con números reales",
+    "Ya no se queda en «voy a simular»"
   ],
-  "publishedAt": "2026-12-04T03:06:52Z"
+  "publishedAt": "2026-12-05T04:56:32Z"
 }

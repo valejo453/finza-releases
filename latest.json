@@ -1,12 +1,13 @@
 {
-  "version": "0.6.4",
-  "versionCode": 21,
+  "version": "0.7.1",
+  "versionCode": 26,
   "apkUrl": "https://github.com/valejo453/finza-releases/raw/main/finza.apk",
-  "sha256": "c3a2f1a49951f18dd39f1b3c6a789e7f040a72dae469a3e4c84d720eba91fd32",
+  "sha256": "ecb229d1886ef787f86645cc56290f12205a4f5f7aef6fc8d564f750fd6af332",
   "notes": [
-    "Asesor con criterio de contador, asesor financiero y administrador",
-    "Simula cuotas y plazos con números reales",
-    "Ya no se queda en «voy a simular»"
+    "Cuadrar con el banco: cuentas y cortes de tarjeta",
+    "Tu mes y ritmo de gasto",
+    "Revisión semanal",
+    "Consejo del día que se actualiza y chat que se acomoda al teclado"
   ],
-  "publishedAt": "2026-12-05T04:56:32Z"
+  "publishedAt": "2026-12-05T16:09:20Z"
 }

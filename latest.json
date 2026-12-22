@@ -1,10 +1,12 @@
 {
-  "version": "0.7.2",
-  "versionCode": 29,
+  "version": "0.7.3",
+  "versionCode": 30,
   "apkUrl": "https://github.com/valejo453/finza-releases/raw/main/finza.apk",
-  "sha256": "72572a6c70b2a20611695d9dfcf98b52d5d213909e570816609c6db308c46acc",
+  "sha256": "097679e6e4733ae7569c4d60302898e9294db970a1ef6d2b90c6f2c3f60a0884",
   "notes": [
-    "Liquidar deudas: préstamos, VisaCuotas y Extrafinanciamiento"
+    "Cuotas: ahora dice cuándo se cargan y cuándo se pagan",
+    "Tarjetas: se registran con lo que dice tu banco",
+    "Empezar de cero en Ajustes"
   ],
-  "publishedAt": "2026-12-05T23:11:41Z"
+  "publishedAt": "2026-12-22T19:37:32Z"
 }
